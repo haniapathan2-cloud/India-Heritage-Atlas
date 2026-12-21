@@ -136,7 +136,7 @@ function buildSummaryText(
 export function getPlannerState(db: DatabaseSync, workspaceId: string): PlannerState {
   const workspace = db
     .prepare('SELECT travelers, planner_tier, saved_stay_id FROM workspaces WHERE id = ?')
-    .get(workspaceId) as WorkspaceRow;
+    .get(workspaceId) as unknown as WorkspaceRow;
 
   const slotRows = db
     .prepare(
