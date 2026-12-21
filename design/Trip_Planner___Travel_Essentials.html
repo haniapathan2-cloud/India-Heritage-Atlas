@@ -1,0 +1,703 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trip Planner &amp; Travel Essentials — India Heritage Atlas</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="186f32e4c70c86e5===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#9A6700',
+        'on-accent': '#FFFFFF',
+        'success': '#1E6B43',
+        'on-success': '#FFFFFF',
+        'warning': '#9C5B00',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#7E2408',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#9E3B1E',
+        'light-on-primary-container': '#FFC7B8',
+        'light-secondary': '#865041',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFB8A5',
+        'light-on-secondary-container': '#7A4638',
+        'light-tertiary': '#004966',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#006287',
+        'light-on-tertiary-container': '#A2DBFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#241916',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#EAD6D1',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1ED',
+        'light-surface-container': '#FEE9E4',
+        'light-surface-container-high': '#F9E4DE',
+        'light-surface-container-highest': '#F3DED9',
+        'light-on-surface': '#241916',
+        'light-surface-variant': '#FBDCD4',
+        'light-on-surface-variant': '#57423C',
+        'light-outline': '#8A726B',
+        'light-outline-variant': '#DEC0B8',
+        'light-inverse-surface': '#3A2E2A',
+        'light-inverse-on-surface': '#FFEDE8',
+        'light-inverse-primary': '#FFB5A0',
+        'dark-primary': '#FFB5A0',
+        'dark-on-primary': '#601500',
+        'dark-primary-container': '#9E3B1E',
+        'dark-on-primary-container': '#FFC7B8',
+        'dark-secondary': '#FCB6A2',
+        'dark-on-secondary': '#4F2417',
+        'dark-secondary-container': '#6A392B',
+        'dark-on-secondary-container': '#E9A592',
+        'dark-tertiary': '#89CFF9',
+        'dark-on-tertiary': '#00344A',
+        'dark-tertiary-container': '#006287',
+        'dark-on-tertiary-container': '#A2DBFF',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1B110E',
+        'dark-on-background': '#F3DED9',
+        'dark-surface': '#1B110E',
+        'dark-surface-dim': '#1B110E',
+        'dark-surface-bright': '#433633',
+        'dark-surface-container-lowest': '#150C09',
+        'dark-surface-container-low': '#241916',
+        'dark-surface-container': '#281D1A',
+        'dark-surface-container-high': '#332724',
+        'dark-surface-container-highest': '#3E322F',
+        'dark-on-surface': '#F3DED9',
+        'dark-surface-variant': '#57423C',
+        'dark-on-surface-variant': '#DEC0B8',
+        'dark-outline': '#A58B84',
+        'dark-outline-variant': '#57423C',
+        'dark-inverse-surface': '#F3DED9',
+        'dark-inverse-on-surface': '#3A2E2A',
+        'dark-inverse-primary': '#A23E21',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Cormorant Garamond"', 'sans-serif'],
+        'headline': ['"Cormorant Garamond"', 'sans-serif'],
+        'title': ['"Proza Libre"', 'sans-serif'],
+        'body': ['"Proza Libre"', 'sans-serif'],
+        'label': ['"Proza Libre"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['52px', { lineHeight: '58px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Proza+Libre:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    @media print {
+      header, footer, #essentials-section, #mobile-nav-drawer, #toast-container, .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff !important;
+        color: #000000 !important;
+      }
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-body transition-colors duration-state-change">
+
+  <!-- Sticky Global Header (Shared Shell) -->
+  <header class="sticky top-0 z-40 border-b border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low">
+    <div class="max-w-[1280px] mx-auto px-3 sm:px-4 md:px-6 h-16 flex items-center justify-between gap-2 md:gap-gutter-md">
+      <!-- Brand Logo -->
+      <a href="../india-heritage-atlas/IndiaHeritageAtlas.html#hero-section" class="flex items-center gap-2 min-w-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded">
+        <span class="w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary inline-flex items-center justify-center shrink-0">
+          <span class="material-symbols-outlined text-[18px] sm:text-[20px]" aria-hidden="true">temple_hindu</span>
+        </span>
+        <div class="flex flex-col min-w-0">
+          <span class="font-headline text-title-md leading-none text-light-on-surface dark:text-dark-on-surface truncate" data-design-text-token="title-md">India Heritage Atlas</span>
+          <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate" data-design-text-token="label-sm">Sample Guide Data</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-5 shrink-0">
+        <a href="../india-heritage-atlas/IndiaHeritageAtlas.html#catalog-section" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">Explore</a>
+        <a href="../india-heritage-atlas/IndiaHeritageAtlas.html#map-section" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">Interactive Map</a>
+        <a href="../where-to-stay/WhereToStay.html" class="font-label text-label-lg text-light-on-surface dark:text-dark-on-surface hover:text-light-primary dark:hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-lg">Where to Stay</a>
+        <a href="#planner-workspace" aria-current="page" class="font-label text-label-lg text-light-primary dark:text-dark-primary border-b-2 border-light-primary dark:border-dark-primary pb-0.5 transition-colors duration-state-change" data-design-text-token="label-lg">Trip Planner</a>
+        <a href="#essentials-section" class="font-label text-label-lg text-light-primary dark:text-dark-primary hover:underline flex items-center gap-1" data-design-text-token="label-lg">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">health_and_safety</span>
+          <span>Travel Essentials</span>
+        </a>
+      </nav>
+
+      <!-- Global Controls -->
+      <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+        <a href="../india-heritage-atlas/IndiaHeritageAtlas.html#catalog-section" aria-label="View saved favorites" class="inline-flex items-center gap-1 px-2 sm:px-3 py-1.5 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface hover:border-light-primary dark:hover:border-dark-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[16px] sm:text-[18px] text-light-primary dark:text-dark-primary" aria-hidden="true">favorite</span>
+          <span id="favorites-count" class="font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">0</span>
+        </a>
+
+        <label for="lang-select" class="sr-only">Language</label>
+        <select id="lang-select" aria-label="Select interface language" class="rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface font-label text-label-md py-1.5 pl-2 pr-6 focus:border-light-primary focus:ring-light-primary">
+          <option value="en">EN</option>
+          <option value="hi">हिंदी</option>
+          <option value="mr">मराठी</option>
+          <option value="ta">தமிழ்</option>
+          <option value="fr">FR</option>
+        </select>
+
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" id="btn-theme-toggle" aria-label="Toggle Light or Dark theme" class="inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded-full border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container text-light-on-surface dark:text-dark-on-surface hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high transition-colors duration-state-change">
+          <span id="theme-icon" class="material-symbols-outlined text-[18px] sm:text-[20px]" aria-hidden="true">dark_mode</span>
+        </button>
+
+        <button type="button" id="btn-mobile-menu" aria-label="Open navigation menu" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-8 h-8 sm:w-9 sm:h-9 rounded border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Trip Planner Workspace -->
+    <section id="planner-workspace" class="py-10 md:py-12 border-b border-light-outline-variant dark:border-dark-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-4 md:px-6 flex flex-col gap-gutter-xl">
+        <!-- Title & Export Actions -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-gutter-md">
+          <div class="max-w-2xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-light-surface-container dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant mb-3">
+              <span class="material-symbols-outlined text-[16px] text-light-primary dark:text-dark-primary" aria-hidden="true">calendar_month</span>
+              <span class="font-label text-label-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="label-md">Interactive Itinerary &amp; ₹ Estimator</span>
+            </div>
+            <h1 class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface dark:text-dark-on-surface text-balance" data-design-text-token="display-lg">
+              Day 1–3 Trip Planner
+            </h1>
+            <p class="font-body text-body-lg text-light-on-surface-variant dark:text-dark-on-surface-variant mt-2 text-pretty" data-design-text-token="body-lg">
+              Assign heritage sites to Morning, Afternoon, and Evening slots, attach your saved stay, and export a print-ready ₹ estimate.
+            </p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3 no-print">
+            <button type="button" id="btn-copy-summary" class="inline-flex items-center gap-2 px-4 py-2.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container font-label text-label-lg hover:border-light-primary transition-colors">
+              <span class="material-symbols-outlined text-[18px] text-light-primary dark:text-dark-primary" aria-hidden="true">content_copy</span>
+              <span data-design-text-token="label-lg">Copy Trip Summary</span>
+            </button>
+            <button type="button" id="btn-print-summary" class="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg hover:bg-light-primary-container transition-colors">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">print</span>
+              <span data-design-text-token="label-lg">Print Summary</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Budget Estimator & Breakdown Dashboard -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+          <!-- Controls Card -->
+          <div class="lg:col-span-5 rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low p-6 flex flex-col justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-md">
+              <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Trip Parameters</h2>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-md">
+                <div>
+                  <label for="planner-travelers" class="block font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant mb-1.5" data-design-text-token="label-md">Travelers (1–10)</label>
+                  <div class="flex items-center gap-2">
+                    <button type="button" id="btn-travelers-minus" aria-label="Decrease travelers" class="w-9 h-9 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container font-label text-label-lg">-</button>
+                    <input type="number" id="planner-travelers" min="1" max="10" value="4" class="w-16 text-center rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container font-mono text-mono-md tabular-nums">
+                    <button type="button" id="btn-travelers-plus" aria-label="Increase travelers" class="w-9 h-9 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container font-label text-label-lg">+</button>
+                  </div>
+                </div>
+
+                <div>
+                  <label for="planner-tier" class="block font-label text-label-md text-light-on-surface-variant dark:text-dark-on-surface-variant mb-1.5" data-design-text-token="label-md">Stay &amp; Travel Tier</label>
+                  <select id="planner-tier" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container font-body text-body-md">
+                    <option value="Budget">Budget (₹1,200/night)</option>
+                    <option value="Mid-Range">Mid-Range (₹3,800/night)</option>
+                    <option value="Heritage">Heritage (₹9,500/night)</option>
+                  </select>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-3.5 rounded bg-light-surface-container-lowest dark:bg-dark-surface-container border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-2">
+              <div class="flex items-center gap-2 min-w-0">
+                <span class="material-symbols-outlined text-[20px] text-light-primary dark:text-dark-primary shrink-0" aria-hidden="true">hotel</span>
+                <span id="planner-saved-stay-text" class="font-body text-body-sm text-light-on-surface dark:text-dark-on-surface truncate" data-design-text-token="body-sm">Using tier default</span>
+              </div>
+              <a href="../where-to-stay/WhereToStay.html" class="font-label text-label-md text-light-primary dark:text-dark-primary hover:underline shrink-0" data-design-text-token="label-md">Change Stay</a>
+            </div>
+          </div>
+
+          <!-- Cost Breakdown Metrics -->
+          <div class="lg:col-span-7 rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-6 flex flex-col justify-between gap-gutter-md">
+            <div class="flex items-center justify-between gap-2">
+              <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Estimated ₹ Breakdown (Sample)</h2>
+              <span id="planner-total-hours" class="px-3 py-1 rounded-full bg-light-tertiary dark:bg-dark-tertiary text-light-on-tertiary dark:text-dark-on-tertiary font-mono text-mono-md tabular-nums" data-design-text-token="mono-md">0 hrs sightseeing</span>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md">
+              <div class="p-4 rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+                <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block" data-design-text-token="label-sm">Stay (2 Nights)</span>
+                <span id="cost-stay" class="font-mono text-title-lg text-light-on-surface dark:text-dark-on-surface tabular-nums mt-1 block" data-design-text-token="title-lg">₹0</span>
+              </div>
+              <div class="p-4 rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+                <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block" data-design-text-token="label-sm">Meals &amp; Transit</span>
+                <span id="cost-daily" class="font-mono text-title-lg text-light-on-surface dark:text-dark-on-surface tabular-nums mt-1 block" data-design-text-token="title-lg">₹0</span>
+              </div>
+              <div class="p-4 rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant">
+                <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant block" data-design-text-token="label-sm">Site Entries</span>
+                <span id="cost-entries" class="font-mono text-title-lg text-light-on-surface dark:text-dark-on-surface tabular-nums mt-1 block" data-design-text-token="title-lg">₹0</span>
+              </div>
+            </div>
+
+            <div class="pt-4 border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+              <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-md">Total Estimated Budget</span>
+              <span id="planner-total-cost" class="font-mono text-headline-md text-light-primary dark:text-dark-primary tabular-nums" data-design-text-token="headline-md">₹0</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Day 1-3 Slot Builder -->
+        <div id="planner-days-grid" class="grid grid-cols-1 lg:grid-cols-3 gap-gutter-lg items-stretch"></div>
+      </div>
+    </section>
+
+    <!-- Travel Essentials & Persistent Packing Checklist -->
+    <section id="essentials-section" class="py-12 bg-light-surface-container-low dark:bg-dark-surface-container-low">
+      <div class="max-w-[1280px] mx-auto px-4 md:px-6 grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl">
+        <!-- Travel Essentials Cards -->
+        <div class="lg:col-span-6 flex flex-col gap-gutter-md">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-lg">Travel Essentials</h2>
+          <p class="font-body text-body-md text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-md">
+            Practical ground readiness for domestic families, international visitors, and solo travelers.
+          </p>
+
+          <div class="grid grid-cols-1 gap-gutter-md mt-2">
+            <div class="p-4 rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container">
+              <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface mb-1" data-design-text-token="title-md">UPI &amp; Small Cash</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">UPI works across cities and towns; carry ₹500–₹1,500 in small notes for hill forts, shoe-keepers, and local transit.</p>
+            </div>
+            <div class="p-4 rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container">
+              <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface mb-1" data-design-text-token="title-md">Temple &amp; Monument Etiquette</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Remove footwear before sacred sanctums, cover shoulders and knees, and follow ASI flash/tripod restrictions.</p>
+            </div>
+            <div class="p-4 rounded-md border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container">
+              <h3 class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface mb-1" data-design-text-token="title-md">Emergency Helplines (Verify Live)</h3>
+              <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">National Emergency: 112 • Incredible India Tourist Helpline: 1800-11-1363 / 1363.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Persistent Packing Checklist -->
+        <div class="lg:col-span-6 rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-6 flex flex-col justify-between gap-gutter-md">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-4">
+              <h2 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface" data-design-text-token="headline-md">Packing Checklist</h2>
+              <span id="packing-progress" class="font-mono text-mono-md text-light-primary dark:text-dark-primary tabular-nums" data-design-text-token="mono-md">0/8 packed</span>
+            </div>
+            <div id="packing-list" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5"></div>
+          </div>
+          <div class="pt-3 border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between">
+            <span class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Saved automatically in browser</span>
+            <button type="button" id="btn-reset-packing" class="px-3.5 py-1.5 rounded border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-md hover:border-light-primary">Reset Checklist</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Global Footer (Shared Shell) -->
+  <footer class="bg-light-surface-container-low dark:bg-dark-surface-container-low py-10 border-t border-light-outline-variant dark:border-dark-outline-variant">
+    <div class="max-w-[1280px] mx-auto px-4 md:px-6 flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+      <div>
+        <p class="font-headline text-title-lg text-light-on-surface dark:text-dark-on-surface" data-design-text-token="title-lg">India Heritage Atlas</p>
+        <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mt-1" data-design-text-token="body-sm">
+          Sample Guide Data — verify live timings, ticket prices, and travel advisories before visiting.
+        </p>
+      </div>
+      <div class="flex flex-wrap items-center gap-4">
+        <a href="../india-heritage-atlas/IndiaHeritageAtlas.html" class="font-label text-label-md text-light-primary dark:text-dark-primary hover:underline" data-design-text-token="label-md">Back to Explore</a>
+        <span class="font-mono text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant" data-design-text-token="body-sm">Client-Side • Zero Paid APIs</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-nav-drawer" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <div id="mobile-nav-backdrop" class="fixed inset-0 bg-black/50"></div>
+    <div class="fixed inset-y-0 left-0 w-72 bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-r border-light-outline-variant dark:border-dark-outline-variant p-6 flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between pb-4 border-b border-light-outline-variant dark:border-dark-outline-variant">
+        <span class="font-headline text-title-lg" data-design-text-token="title-lg">Menu</span>
+        <button type="button" id="btn-close-mobile-nav" aria-label="Close navigation menu" class="w-8 h-8 rounded-full border border-light-outline-variant dark:border-dark-outline-variant inline-flex items-center justify-center">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <nav class="flex flex-col gap-3">
+        <a href="../india-heritage-atlas/IndiaHeritageAtlas.html#catalog-section" class="font-label text-label-lg py-2">Explore Sites</a>
+        <a href="../india-heritage-atlas/IndiaHeritageAtlas.html#map-section" class="font-label text-label-lg py-2">Interactive Map</a>
+        <a href="../where-to-stay/WhereToStay.html" class="font-label text-label-lg py-2">Where to Stay</a>
+        <a href="#planner-workspace" class="font-label text-label-lg py-2 text-light-primary dark:text-dark-primary">Trip Planner</a>
+        <a href="#essentials-section" class="font-label text-label-lg py-2">Travel Essentials</a>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast-container" class="fixed bottom-5 right-5 z-50 hidden px-4 py-3 rounded-md bg-light-inverse-surface dark:bg-dark-inverse-surface text-light-inverse-on-surface dark:text-dark-inverse-on-surface font-label text-label-md border border-light-outline-variant"></div>
+
+  <script>
+    (function () {
+      const memoryStore = {};
+      function safeGet(key, fallback) {
+        try {
+          const val = window.localStorage.getItem(key);
+          return val !== null ? JSON.parse(val) : fallback;
+        } catch (e) {
+          return key in memoryStore ? memoryStore[key] : fallback;
+        }
+      }
+      function safeSet(key, val) {
+        memoryStore[key] = val;
+        try {
+          window.localStorage.setItem(key, JSON.stringify(val));
+        } catch (e) {}
+      }
+
+      const DESTINATIONS = [
+        { id: 'ajanta-ellora', name: 'Ajanta & Ellora Caves', city: 'Chhatrapati Sambhajinagar', hours: 5 },
+        { id: 'sangamner-spotlight', name: 'Sangamner & Pravara Valley', city: 'Sangamner', hours: 4 },
+        { id: 'taj-mahal', name: 'Taj Mahal', city: 'Agra', hours: 3 },
+        { id: 'jaipur-amber-fort', name: 'Amber Fort & Jaipur', city: 'Jaipur', hours: 4 },
+        { id: 'hampi-ruins', name: 'Hampi Group of Monuments', city: 'Vijayanagara', hours: 5 },
+        { id: 'kerala-backwaters', name: 'Alleppey & Kerala Backwaters', city: 'Alappuzha', hours: 4 },
+        { id: 'konark-sun-temple', name: 'Konark Sun Temple', city: 'Konark', hours: 3 },
+        { id: 'csmt-mumbai', name: 'Chhatrapati Shivaji Terminus', city: 'Mumbai', hours: 2 },
+        { id: 'varanasi-ghats', name: 'Varanasi Ghats & Sarnath', city: 'Varanasi', hours: 4 },
+        { id: 'thanjavur-brihadeeswarar', name: 'Brihadeeswarar Temple', city: 'Thanjavur', hours: 3 },
+        { id: 'khajuraho-temples', name: 'Khajuraho Group of Monuments', city: 'Khajuraho', hours: 4 },
+        { id: 'kaziranga-park', name: 'Kaziranga National Park', city: 'Kohora', hours: 4 }
+      ];
+
+      const STAYS = [
+        { id: 'stay-1', name: 'Zostel & Backpacker Commons', price: 1100 },
+        { id: 'stay-2', name: 'Pravara River Homestay', price: 1400 },
+        { id: 'stay-3', name: 'Deccan Courtyard Inn', price: 3600 },
+        { id: 'stay-4', name: 'Vembanad Palm Retreat', price: 4200 },
+        { id: 'stay-5', name: 'Rambagh Heritage Haveli', price: 9500 },
+        { id: 'stay-6', name: 'Maratha Wada Manor', price: 8200 },
+        { id: 'stay-7', name: 'Ganga Ghat Heritage Lodge', price: 3900 },
+        { id: 'stay-8', name: 'Kalinga Coastal Eco-Stay', price: 1650 },
+        { id: 'stay-9', name: 'Brahmaputra Tea Bungalow', price: 8900 }
+      ];
+
+      const PACKING_ITEMS = [
+        { id: 'pack-1', label: 'Cotton scarf / shawl' },
+        { id: 'pack-2', label: 'Slip-on walking shoes' },
+        { id: 'pack-3', label: 'Refillable water bottle' },
+        { id: 'pack-4', label: 'Small cash notes + UPI' },
+        { id: 'pack-5', label: 'Sunscreen & wide-brim hat' },
+        { id: 'pack-6', label: 'Power bank & offline notes' },
+        { id: 'pack-7', label: 'Photo ID / Passport copy' },
+        { id: 'pack-8', label: 'Light rain jacket' }
+      ];
+
+      let state = {
+        theme: safeGet('iha_theme', 'light'),
+        lang: safeGet('iha_lang', 'en'),
+        favorites: safeGet('iha_favorites', ['ajanta-ellora', 'sangamner-spotlight']),
+        savedStayId: safeGet('iha_saved_stay', null),
+        travelers: safeGet('iha_travelers', 4),
+        plannerTier: safeGet('iha_planner_tier', 'Mid-Range'),
+        itinerary: safeGet('iha_itinerary', {
+          1: { Morning: 'ajanta-ellora', Afternoon: null, Evening: null },
+          2: { Morning: 'sangamner-spotlight', Afternoon: null, Evening: null },
+          3: { Morning: null, Afternoon: null, Evening: null }
+        }),
+        packing: safeGet('iha_packing', { 'pack-1': true, 'pack-2': true })
+      };
+
+      function showToast(msg) {
+        const el = document.getElementById('toast-container');
+        el.textContent = msg;
+        el.classList.remove('hidden');
+        clearTimeout(el._t);
+        el._t = setTimeout(() => el.classList.add('hidden'), 2400);
+      }
+
+      function applyTheme() {
+        const html = document.documentElement;
+        const icon = document.getElementById('theme-icon');
+        if (state.theme === 'dark') {
+          html.classList.add('dark');
+          icon.textContent = 'light_mode';
+        } else {
+          html.classList.remove('dark');
+          icon.textContent = 'dark_mode';
+        }
+        safeSet('iha_theme', state.theme);
+      }
+
+      function renderPlanner() {
+        document.getElementById('favorites-count').textContent = String(state.favorites.length);
+        const daysGrid = document.getElementById('planner-days-grid');
+        daysGrid.innerHTML = '';
+
+        let totalHours = 0;
+        let siteCount = 0;
+        const slots = ['Morning', 'Afternoon', 'Evening'];
+        const optionsHtml = DESTINATIONS.map((d) => `<option value="${d.id}">${d.name} (${d.city})</option>`).join('');
+
+        [1, 2, 3].forEach((day) => {
+          const dayCard = document.createElement('div');
+          dayCard.className = 'rounded-lg border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container p-5 flex flex-col gap-gutter-md';
+          let slotsHtml = '';
+          slots.forEach((slot) => {
+            const siteId = state.itinerary[day] && state.itinerary[day][slot];
+            const site = siteId ? DESTINATIONS.find((d) => d.id === siteId) : null;
+            if (site) {
+              totalHours += site.hours;
+              siteCount += 1;
+              slotsHtml += `
+                <div class="p-3.5 rounded bg-light-surface-container-low dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-2">
+                  <div>
+                    <span class="font-label text-label-sm text-light-primary dark:text-dark-primary block">${slot}</span>
+                    <span class="font-title text-title-md text-light-on-surface dark:text-dark-on-surface block">${site.name}</span>
+                    <span class="font-mono text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">~${site.hours} hrs • ${site.city}</span>
+                  </div>
+                  <button type="button" data-remove-day="${day}" data-remove-slot="${slot}" aria-label="Remove ${site.name}" class="remove-slot-btn w-8 h-8 rounded-full hover:bg-light-surface-container dark:hover:bg-dark-surface-container-high inline-flex items-center justify-center text-light-on-surface-variant dark:text-dark-on-surface-variant">
+                    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">delete</span>
+                  </button>
+                </div>
+              `;
+            } else {
+              slotsHtml += `
+                <div class="p-3 rounded border border-dashed border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-2">
+                  <span class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">${slot}</span>
+                  <select data-add-day="${day}" data-add-slot="${slot}" aria-label="Add destination to Day ${day} ${slot}" class="add-slot-select w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low font-body text-body-sm py-1.5">
+                    <option value="">+ Add heritage site...</option>
+                    ${optionsHtml}
+                  </select>
+                </div>
+              `;
+            }
+          });
+          dayCard.innerHTML = `
+            <h3 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface border-b border-light-outline-variant dark:border-dark-outline-variant pb-2" data-design-text-token="headline-md">Day ${day}</h3>
+            <div class="flex flex-col gap-3">${slotsHtml}</div>
+          `;
+          daysGrid.appendChild(dayCard);
+        });
+
+        const travelers = Math.max(1, Math.min(10, Number(state.travelers) || 1));
+        document.getElementById('planner-travelers').value = String(travelers);
+        document.getElementById('planner-tier').value = state.plannerTier;
+
+        const savedStay = state.savedStayId ? STAYS.find((s) => s.id === state.savedStayId) : null;
+        const tierRates = { Budget: 1200, 'Mid-Range': 3800, Heritage: 9500 };
+        const stayRate = savedStay ? savedStay.price : (tierRates[state.plannerTier] || 3800);
+        const rooms = Math.ceil(travelers / 2);
+        const stayCost = siteCount > 0 || savedStay ? stayRate * rooms * 2 : 0;
+        const dailyPerPerson = state.plannerTier === 'Budget' ? 750 : state.plannerTier === 'Heritage' ? 2800 : 1500;
+        const dailyCost = siteCount > 0 ? dailyPerPerson * travelers * 3 : 0;
+        const entryCost = siteCount > 0 ? siteCount * 150 * travelers : 0;
+        const totalCost = stayCost + dailyCost + entryCost;
+
+        document.getElementById('planner-total-hours').textContent = `${totalHours} hrs sightseeing`;
+        document.getElementById('cost-stay').textContent = `₹${stayCost.toLocaleString('en-IN')}`;
+        document.getElementById('cost-daily').textContent = `₹${dailyCost.toLocaleString('en-IN')}`;
+        document.getElementById('cost-entries').textContent = `₹${entryCost.toLocaleString('en-IN')}`;
+        document.getElementById('planner-total-cost').textContent = `₹${totalCost.toLocaleString('en-IN')}`;
+        document.getElementById('planner-saved-stay-text').textContent = savedStay
+          ? `${savedStay.name} (₹${savedStay.price.toLocaleString('en-IN')}/night)`
+          : `${state.plannerTier} tier (₹${stayRate.toLocaleString('en-IN')}/night)`;
+      }
+
+      function renderPacking() {
+        const listEl = document.getElementById('packing-list');
+        listEl.innerHTML = '';
+        let checkedCount = 0;
+        PACKING_ITEMS.forEach((item) => {
+          const checked = Boolean(state.packing[item.id]);
+          if (checked) checkedCount += 1;
+          const row = document.createElement('label');
+          row.className = 'flex items-center gap-2.5 p-2.5 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-low dark:bg-dark-surface-container-low cursor-pointer';
+          row.innerHTML = `
+            <input type="checkbox" data-pack-id="${item.id}" ${checked ? 'checked' : ''} class="pack-checkbox rounded text-light-primary focus:ring-light-primary" />
+            <span class="font-body text-body-sm ${checked ? 'line-through text-light-on-surface-variant dark:text-dark-on-surface-variant' : 'text-light-on-surface dark:text-dark-on-surface'}">${item.label}</span>
+          `;
+          listEl.appendChild(row);
+        });
+        document.getElementById('packing-progress').textContent = `${checkedCount}/${PACKING_ITEMS.length} packed`;
+      }
+
+      document.getElementById('planner-days-grid').addEventListener('change', (e) => {
+        const sel = e.target.closest('.add-slot-select');
+        if (!sel || !sel.value) return;
+        const day = sel.getAttribute('data-add-day');
+        const slot = sel.getAttribute('data-add-slot');
+        state.itinerary[day][slot] = sel.value;
+        safeSet('iha_itinerary', state.itinerary);
+        renderPlanner();
+        showToast(`Added to Day ${day} (${slot})`);
+      });
+
+      document.getElementById('planner-days-grid').addEventListener('click', (e) => {
+        const btn = e.target.closest('.remove-slot-btn');
+        if (!btn) return;
+        const day = btn.getAttribute('data-remove-day');
+        const slot = btn.getAttribute('data-remove-slot');
+        state.itinerary[day][slot] = null;
+        safeSet('iha_itinerary', state.itinerary);
+        renderPlanner();
+      });
+
+      document.getElementById('btn-travelers-minus').addEventListener('click', () => {
+        state.travelers = Math.max(1, Number(state.travelers) - 1);
+        safeSet('iha_travelers', state.travelers);
+        renderPlanner();
+      });
+      document.getElementById('btn-travelers-plus').addEventListener('click', () => {
+        state.travelers = Math.min(10, Number(state.travelers) + 1);
+        safeSet('iha_travelers', state.travelers);
+        renderPlanner();
+      });
+      document.getElementById('planner-travelers').addEventListener('change', (e) => {
+        state.travelers = Math.max(1, Math.min(10, Number(e.target.value) || 1));
+        safeSet('iha_travelers', state.travelers);
+        renderPlanner();
+      });
+      document.getElementById('planner-tier').addEventListener('change', (e) => {
+        state.plannerTier = e.target.value;
+        safeSet('iha_planner_tier', state.plannerTier);
+        renderPlanner();
+      });
+
+      document.getElementById('btn-copy-summary').addEventListener('click', () => {
+        const lines = ['India Heritage Atlas — Sample Trip Summary', `Travelers: ${state.travelers} | Tier: ${state.plannerTier}`, ''];
+        let count = 0;
+        [1, 2, 3].forEach((d) => {
+          lines.push(`Day ${d}:`);
+          ['Morning', 'Afternoon', 'Evening'].forEach((s) => {
+            const id = state.itinerary[d][s];
+            const site = id ? DESTINATIONS.find((x) => x.id === id) : null;
+            if (site) {
+              count += 1;
+              lines.push(`  - ${s}: ${site.name} (${site.city})`);
+            }
+          });
+        });
+        if (count === 0) {
+          showToast('Add at least one destination to build your summary.');
+          return;
+        }
+        lines.push('', `Estimated Total: ${document.getElementById('planner-total-cost').textContent}`, 'Sample Guide Data — verify live timings & prices before visiting.');
+        const txt = lines.join('\n');
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(txt).then(() => showToast('Trip summary copied')).catch(() => showToast('Use Print Summary to export'));
+        } else {
+          showToast('Use Print Summary to export');
+        }
+      });
+
+      document.getElementById('btn-print-summary').addEventListener('click', () => window.print());
+
+      document.getElementById('packing-list').addEventListener('change', (e) => {
+        if (!e.target.classList.contains('pack-checkbox')) return;
+        state.packing[e.target.getAttribute('data-pack-id')] = e.target.checked;
+        safeSet('iha_packing', state.packing);
+        renderPacking();
+      });
+      document.getElementById('btn-reset-packing').addEventListener('click', () => {
+        state.packing = {};
+        safeSet('iha_packing', state.packing);
+        renderPacking();
+      });
+
+      document.getElementById('btn-theme-toggle').addEventListener('click', () => {
+        state.theme = state.theme === 'light' ? 'dark' : 'light';
+        applyTheme();
+      });
+      document.getElementById('btn-mobile-menu').addEventListener('click', () => document.getElementById('mobile-nav-drawer').classList.remove('hidden'));
+      document.getElementById('btn-close-mobile-nav').addEventListener('click', () => document.getElementById('mobile-nav-drawer').classList.add('hidden'));
+      document.getElementById('mobile-nav-backdrop').addEventListener('click', () => document.getElementById('mobile-nav-drawer').classList.add('hidden'));
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') document.getElementById('mobile-nav-drawer').classList.add('hidden');
+      });
+
+      applyTheme();
+      document.getElementById('lang-select').value = state.lang;
+      renderPlanner();
+      renderPacking();
+    })();
+  </script>
+
+
+</body></html>

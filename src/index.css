@@ -1,0 +1,132 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-accent: #9A6700;
+  --color-on-accent: #FFFFFF;
+  --color-success: #1E6B43;
+  --color-on-success: #FFFFFF;
+  --color-warning: #9C5B00;
+  --color-on-warning: #FFFFFF;
+
+  --color-light-primary: #7E2408;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #9E3B1E;
+  --color-light-on-primary-container: #FFC7B8;
+  --color-light-secondary: #865041;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFB8A5;
+  --color-light-on-secondary-container: #7A4638;
+  --color-light-tertiary: #004966;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #006287;
+  --color-light-on-tertiary-container: #A2DBFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FFF8F6;
+  --color-light-on-background: #241916;
+  --color-light-surface: #FFF8F6;
+  --color-light-surface-dim: #EAD6D1;
+  --color-light-surface-bright: #FFF8F6;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #FFF1ED;
+  --color-light-surface-container: #FEE9E4;
+  --color-light-surface-container-high: #F9E4DE;
+  --color-light-surface-container-highest: #F3DED9;
+  --color-light-on-surface: #241916;
+  --color-light-surface-variant: #FBDCD4;
+  --color-light-on-surface-variant: #57423C;
+  --color-light-outline: #8A726B;
+  --color-light-outline-variant: #DEC0B8;
+  --color-light-inverse-surface: #3A2E2A;
+  --color-light-inverse-on-surface: #FFEDE8;
+  --color-light-inverse-primary: #FFB5A0;
+
+  --color-dark-primary: #FFB5A0;
+  --color-dark-on-primary: #601500;
+  --color-dark-primary-container: #9E3B1E;
+  --color-dark-on-primary-container: #FFC7B8;
+  --color-dark-secondary: #FCB6A2;
+  --color-dark-on-secondary: #4F2417;
+  --color-dark-secondary-container: #6A392B;
+  --color-dark-on-secondary-container: #E9A592;
+  --color-dark-tertiary: #89CFF9;
+  --color-dark-on-tertiary: #00344A;
+  --color-dark-tertiary-container: #006287;
+  --color-dark-on-tertiary-container: #A2DBFF;
+  --color-dark-error: #FFB4AB;
+  --color-dark-on-error: #690005;
+  --color-dark-error-container: #93000A;
+  --color-dark-on-error-container: #FFDAD6;
+  --color-dark-background: #1B110E;
+  --color-dark-on-background: #F3DED9;
+  --color-dark-surface: #1B110E;
+  --color-dark-surface-dim: #1B110E;
+  --color-dark-surface-bright: #433633;
+  --color-dark-surface-container-lowest: #150C09;
+  --color-dark-surface-container-low: #241916;
+  --color-dark-surface-container: #281D1A;
+  --color-dark-surface-container-high: #332724;
+  --color-dark-surface-container-highest: #3E322F;
+  --color-dark-on-surface: #F3DED9;
+  --color-dark-surface-variant: #57423C;
+  --color-dark-on-surface-variant: #DEC0B8;
+  --color-dark-outline: #A58B84;
+  --color-dark-outline-variant: #57423C;
+  --color-dark-inverse-surface: #F3DED9;
+  --color-dark-inverse-on-surface: #3A2E2A;
+  --color-dark-inverse-primary: #A23E21;
+
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-headline: "Cormorant Garamond", Georgia, serif;
+  --font-title: "Proza Libre", system-ui, sans-serif;
+  --font-body: "Proza Libre", system-ui, sans-serif;
+  --font-label: "Proza Libre", system-ui, sans-serif;
+  --font-mono: "Spline Sans Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-body);
+    transition: background-color 150ms ease-out, color 150ms ease-out;
+  }
+
+  h1, h2 {
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.line-clamp-2 {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #1c1917 !important;
+  }
+}

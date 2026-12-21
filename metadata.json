@@ -1,0 +1,6 @@
+{
+  "name": "India Heritage Atlas",
+  "description": "Explore India's monuments, forts, temples, and natural heritage with an interactive regional map, curated accommodation guide, Day 1-3 trip planner, ₹ budget estimator, and travel essentials checklist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

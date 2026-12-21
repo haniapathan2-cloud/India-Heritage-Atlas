@@ -1,0 +1,32 @@
+{
+  "name": "india-heritage-atlas-backend",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "dev": "tsx watch src/server.ts",
+    "build": "tsc -p tsconfig.build.json && node -e \"const fs=require('node:fs'); fs.mkdirSync('dist/database/migrations',{recursive:true}); fs.cpSync('src/database/migrations','dist/database/migrations',{recursive:true});\"",
+    "start": "node dist/server.js",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "tsx --test tests/foundation/*.test.ts tests/modules/*.test.ts",
+    "test:foundation": "tsx --test tests/foundation/*.test.ts",
+    "test:modules": "tsx --test tests/modules/*.test.ts",
+    "test:watch": "tsx --test --watch tests/foundation/*.test.ts tests/modules/*.test.ts",
+    "db:migrate": "tsx src/database/migrate.ts",
+    "db:seed": "tsx src/database/seed.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^2.4.0",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^22.14.0",
+    "tsx": "^4.21.0",
+    "typescript": "^7.0.2"
+  }
+}
